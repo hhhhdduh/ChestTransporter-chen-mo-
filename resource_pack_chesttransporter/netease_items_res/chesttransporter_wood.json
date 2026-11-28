@@ -1,0 +1,12 @@
+{
+  "format_version": "1.10",
+  "minecraft:item": {
+    "description": {
+      "identifier": "chesttransporter:chesttransporter_wood",
+      "category": "equipment"
+    },
+    "components": {
+      "minecraft:icon": "chesttransporter_wood"
+    }
+  }
+}
